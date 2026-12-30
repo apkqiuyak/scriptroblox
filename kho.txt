@@ -1,8 +1,5 @@
-Mỗi script bắt đầu bằng 1 dòng: ### Tên script || Tựa game
-Các dòng bên dưới là nội dung script, bao nhiêu dòng cũng được. Phần ghi chú trên cùng này menu sẽ bỏ qua.
-
 ### Tumadam Hub || Bloxfruit
-print("loadstring(game:HttpGet("https://raw.githubusercontent.com/apkqiuyak/scriptroblox/refs/heads/main/TumadamHub.lua"))()")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/apkqiuyak/scriptroblox/refs/heads/main/TumadamHub.lua"))()
 
 ### Kitsune Hub || Bloxfruit
-print("loadstring(game:HttpGet("https://flowauth.net/v1/loaders/kitsunescriptbloxfruitmain.lua"))()")
+loadstring(game:HttpGet("https://flowauth.net/v1/loaders/kitsunescriptbloxfruitmain.lua"))()
