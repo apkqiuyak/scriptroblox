@@ -1,2 +1,4 @@
 ### Kitsune Hub || Bloxfruit
 loadstring(game:HttpGet("https://flowauth.net/v1/loaders/kitsunescriptbloxfruitmain.lua"))()
+### Zen Hub || Bloxfruit
+loadstring(game:HttpGet("https://flowauth.net/v1/loaders/zenhubbloxfruit.lua"))()
