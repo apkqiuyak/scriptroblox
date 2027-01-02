@@ -1,5 +1,2 @@
-### Tumadam Hub || Bloxfruit
-loadstring(game:HttpGet("https://raw.githubusercontent.com/apkqiuyak/scriptroblox/refs/heads/main/TumadamHub.lua"))()
-
 ### Kitsune Hub || Bloxfruit
 loadstring(game:HttpGet("https://flowauth.net/v1/loaders/kitsunescriptbloxfruitmain.lua"))()
