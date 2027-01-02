@@ -1,3 +1,5 @@
+### Kasumi Hub || Bloxfruit
+loadstring(game:HttpGet("https://raw.githubusercontent.com/RenjiYuusei/javhdz/refs/heads/main/heovl.lua"))()
 ### Kitsune Hub || Bloxfruit
 loadstring(game:HttpGet("https://flowauth.net/v1/loaders/kitsunescriptbloxfruitmain.lua"))()
 ### Zen Hub || Bloxfruit
